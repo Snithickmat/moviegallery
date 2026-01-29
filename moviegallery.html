@@ -1,0 +1,96 @@
+<html>
+
+<head>
+
+
+    <style>
+        body{
+            text-align: center;
+            background-color: black;
+        }
+        .imageslider{
+            width:30%;
+            height: 150px;
+            border: 10px orange;
+
+
+        }
+        #mainimage{
+            width: 90.6%;
+            height: 400px;
+
+        }
+
+
+    </style>
+    <script src="https://aframe.io/releases/1.6.0/aframe.min.js">
+        
+        
+        
+        </script>
+
+</head>
+
+
+<body>
+    <main>
+        <div>
+            <img id="mainimage" src="napoleon.png">
+    
+        </div>
+    </main>
+    <div>
+        <img class="imageslider" src="napoleon.png" onclick="changeimage1()">
+        <img class="imageslider" src="fnaf1&2movie(s).png" onclick="changeimage2()">
+        <img class="imageslider" src="funnyguydressedaswoman.png" onclick="changeimage3()">
+
+
+
+    </div>
+
+    <div>
+        <img class="imageslider" src="avatar3.png" onclick="changeimage4()">
+        <img class="imageslider" src="spiderman.png" onclick="changeimage5()">
+        <img class="imageslider" src="vikram.png" onclick="changeimage6()">
+    
+    
+    </div>
+
+            
+
+    <script>
+        function changeimage1() {
+                document.getElementById("mainimage").src = "napoleon.png"
+            }
+
+            function changeimage2() {
+                document.getElementById("mainimage").src = "fnaf1&2movie(s).png"
+            }
+
+            function changeimage3() {
+                document.getElementById("mainimage").src = "funnyguydressedaswoman.png"
+            }
+
+
+            function changeimage4() {
+                document.getElementById("mainimage").src = "spiderman.png"
+            }
+
+            function changeimage5() {
+                document.getElementById("mainimage").src = "vikram.png"
+            }
+    
+            function changeimage6() {
+                document.getElementById("mainimage").src = "avatar3.png"
+
+            }
+
+
+
+
+
+    </script>
+
+</body>
+
+</html>
